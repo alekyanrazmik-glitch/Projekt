@@ -197,7 +197,8 @@ header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px soli
 .obj-body .btn{margin-top:auto;width:100%}
 /* ЛАЙТБОКС */
 .lb{position:fixed;inset:0;z-index:2147483647;isolation:isolate;background:rgba(8,11,16,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:30px}
-body.lb-open .proj-img,body.lb-open .obj-img{visibility:hidden}
+body.lb-open header,body.lb-open section,body.lb-open footer{visibility:hidden!important}
+body.lb-open #lightbox{visibility:visible!important}
 .lb.open{display:flex}
 .lb img{max-width:90vw;max-height:78vh;border-radius:12px;object-fit:contain}
 .lb-cap{color:#fff;margin-top:18px;font-family:var(--h);font-weight:700;font-size:18px;text-align:center}
